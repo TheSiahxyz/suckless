@@ -158,7 +158,7 @@ static const Rule rules[] = {
   { BROWSER,              "Navigator",        NULL,           1 << 1,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,         0,       1,           -1,           0,           0 },
   { BROWSER2,             "Navigator",        NULL,           1 << 1,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,         1,       1,           -1,           0,           0 },
   { "Google-chrome",      NULL,               NULL,                0,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,        -1,       1,           -1,           1,           0 },
-  { NULL,                 "libreoffice",      NULL,           1 << 2,     1,        activeopacity,  inactiveopacity,  0,          0,          0,         0,       1,           -1,           0,           0 },
+  { "Soffice",            "soffice",          NULL,           1 << 2,     1,        activeopacity,  inactiveopacity,  0,          0,          0,         0,       1,           -1,           0,           0 },
   { "mpv",                "video",            NULL,           1 << 3,     1,        activeopacity,  inactiveopacity,  0,          1,         -1,         0,       0,            0,           0,           0 },
   { "mpv",                "yv",               NULL,           1 << 3,     1,        activeopacity,  inactiveopacity,  0,          1,         -1,         1,       0,            0,           0,           0 },
   { "mpv",                "music",            NULL,           1 << 4,     1,        activeopacity,  inactiveopacity,  0,          1,         -1,         0,       0,            0,           0,           0 },
