@@ -157,7 +157,7 @@ static const Rule rules[] = {
   { "dev.zed.Zed",        "dev.zed.Zed",      NULL,           1 << 0,     1,        activeopacity,  inactiveopacity,  0,          0,          0,         1,       1,           -1,           0,           0 },
   { BROWSER,              "Navigator",        NULL,           1 << 1,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,         0,       1,           -1,           0,           0 },
   { BROWSER2,             "Navigator",        NULL,           1 << 1,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,         1,       1,           -1,           0,           0 },
-  { "Google-chrome",      NULL,               NULL,                0,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,        -1,       1,           -1,           1,           0 },
+  { "Google-chrome",      NULL,               NULL,           0,          1,        activeopacity,  inactiveopacity,  0,          0,         -1,        -1,       1,           -1,           1,           0 },
   { "Soffice",            "soffice",          NULL,           1 << 2,     1,        activeopacity,  inactiveopacity,  0,          0,          0,         0,       1,           -1,           0,           0 },
   { "mpv",                "video",            NULL,           1 << 3,     1,        activeopacity,  inactiveopacity,  0,          1,         -1,         0,       0,            0,           0,           0 },
   { "mpv",                "yv",               NULL,           1 << 3,     1,        activeopacity,  inactiveopacity,  0,          1,         -1,         1,       0,            0,           0,           0 },
@@ -176,14 +176,14 @@ static const Rule rules[] = {
   { "kakaotalk.exe",      "kakaotalk.exe",    NULL,           1 << 8,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,         0,       1,            0,           1,           0 },
   { "outlook-for-linux",  "outlook-for-linux",NULL,           1 << 8,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,         0,       1,            0,           0,           0 },
   { "teams-for-linux",    "teams-for-linux",  NULL,           1 << 8,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,         1,       1,            0,           0,           0 },
-  { TERMCLASS,            TERMINAL,           "neomutt",           0,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,         2,       1,           -1,           0,           0 },
-  { TERMCLASS,            TERMINAL,           "newsboat",          0,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,         2,       1,           -1,           0,           0 },
+  { TERMCLASS,            TERMINAL,           "neomutt",      0,          1,        activeopacity,  inactiveopacity,  0,          0,         -1,         2,       1,           -1,           0,           0 },
+  { TERMCLASS,            TERMINAL,           "newsboat",     0,          1,        activeopacity,  inactiveopacity,  0,          0,         -1,         2,       1,           -1,           0,           0 },
+  { TERMCLASS,            "stig",             NULL,           0,          1,        activeopacity,  inactiveopacity,  0,          1,          1,         2,       0,           -1,           0,           0 },
   { TERMCLASS,            "spterm",           NULL,           SPTAG(0),   1,        activeopacity,  inactiveopacity,  1,          1,          0,        -1,       1,           -1,           0,           0 },
   { TERMCLASS,            "splf",             NULL,           SPTAG(1),   1,        activeopacity,  inactiveopacity,  1,          1,          0,        -1,       1,           -1,           0,           0 },
   { TERMCLASS,            "spcalc",           NULL,           SPTAG(2),   1,        activeopacity,  inactiveopacity,  1,          1,          0,        -1,       1,           -1,           0,           0 },
   { TERMCLASS,            "vimwikitodo",      NULL,           SPTAG(3),   1,        activeopacity,  inactiveopacity,  1,          1,          0,        -1,       1,           -1,           0,           0 },
   { TERMCLASS,            "floatterm",        NULL,           0,          1,        activeopacity,  inactiveopacity,  1,          1,          0,        -1,       1,            0,           0,           0 },
-  { TERMCLASS,            "stig",             NULL,           0,          1,        activeopacity,  inactiveopacity,  0,          1,          1,        -1,       0,           -1,           0,           0 },
   { NULL,                 NULL,               "Event Tester", 0,          1,        activeopacity,  inactiveopacity,  0,          0,          1,        -1,       1,           -1,           0,           0 }, /* xev */
 };
 
