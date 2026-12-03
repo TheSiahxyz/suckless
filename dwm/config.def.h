@@ -178,7 +178,7 @@ static const Rule rules[] = {
   { "teams-for-linux",    "teams-for-linux",  NULL,           1 << 8,     1,        activeopacity,  inactiveopacity,  0,          0,         -1,         1,       1,            0,           0,           0 },
   { TERMCLASS,            TERMINAL,           "neomutt",      0,          1,        activeopacity,  inactiveopacity,  0,          0,         -1,         2,       1,           -1,           0,           0 },
   { TERMCLASS,            TERMINAL,           "newsboat",     0,          1,        activeopacity,  inactiveopacity,  0,          0,         -1,         2,       1,           -1,           0,           0 },
-  { TERMCLASS,            "stig",             NULL,           0,          1,        activeopacity,  inactiveopacity,  0,          1,          1,         2,       0,           -1,           0,           0 },
+  { TERMCLASS,            TERMINAL,           "stig",         0,          1,        activeopacity,  inactiveopacity,  0,          1,          1,         2,       0,           -1,           0,           0 },
   { TERMCLASS,            "spterm",           NULL,           SPTAG(0),   1,        activeopacity,  inactiveopacity,  1,          1,          0,        -1,       1,           -1,           0,           0 },
   { TERMCLASS,            "splf",             NULL,           SPTAG(1),   1,        activeopacity,  inactiveopacity,  1,          1,          0,        -1,       1,           -1,           0,           0 },
   { TERMCLASS,            "spcalc",           NULL,           SPTAG(2),   1,        activeopacity,  inactiveopacity,  1,          1,          0,        -1,       1,           -1,           0,           0 },
