@@ -1737,6 +1737,8 @@ manage(Window w, XWindowAttributes *wa)
   Client *c, *t = NULL, *term = NULL;
 	Window trans = None;
 	XWindowChanges wc;
+	Monitor *rulemon = NULL; /* monitor chosen by a rule, if not selmon */
+	int restored = 0;        /* tags/monitor restored from _NET_CLIENT_INFO (dwm restart) */
 
 	c = ecalloc(1, sizeof(Client));
 	c->win = w;
@@ -1757,6 +1759,8 @@ manage(Window w, XWindowAttributes *wa)
 	} else {
 		c->mon = selmon;
 		applyrules(c);
+		if (c->mon != selmon)
+			rulemon = c->mon;
 		term = termforwin(c);
 	}
 	opacity(c, c->opacity);
@@ -1789,6 +1793,7 @@ manage(Window w, XWindowAttributes *wa)
 		Atom atom;
 		if (XGetWindowProperty(dpy, c->win, netatom[NetClientInfo], 0L, 2L, False, XA_CARDINAL,
 				&atom, &format, &n, &extra, (unsigned char **)&data) == Success && n == 2) {
+			restored = 1;
 			c->tags = *data;
 			for (m = mons; m; m = m->next) {
 				if (m->num == *(data+1)) {
@@ -1825,6 +1830,12 @@ manage(Window w, XWindowAttributes *wa)
 	setclientstate(c, NormalState);
 	if (selmon->sel && selmon->sel->isfullscreen && !c->isfloating)
 		setfullscreen(selmon->sel, 0);
+	/* a rule sent the new client to another monitor: follow it there,
+	 * unless the rule opts out with noautofocus */
+	if (rulemon && rulemon == c->mon && !restored && !c->noautofocus) {
+		unfocus(selmon->sel, 0);
+		selmon = c->mon;
+	}
 	if (c->mon == selmon)
 		unfocus(selmon->sel, 0);
 	c->mon->sel = c;
